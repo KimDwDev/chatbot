@@ -1,0 +1,368 @@
+@font-face {
+  font-family: 'SBAggroB';
+  src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2108@1.1/SBAggroB.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+/* Main page--------------------------------------------------- */
+.mainContainer {
+  width: 1400px;
+  height: 800px;
+  border-radius: 40px;
+  display: flex;
+  box-shadow: 0px 0px 10px rgb(194, 194, 194);
+  overflow: hidden;
+}
+.mainInform {
+  /* background: linear-gradient(to right, rgb(199, 235, 255) 60%, rgb(255, 255, 255)) ; */
+  background: none;
+  width: 60%;
+  color: rgb(51, 51, 51);
+  position: relative;
+}
+.mainInform img{    
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.mainMent {
+  position: absolute;
+  top: 100px; /* 중앙 정렬을 위해 */
+  left: 40px; /* 중앙 정렬을 위해 */
+  /* transform: translate(-50%, -50%); */
+}
+.mainInform h1 {
+  font-family: 'SBAggroB';
+  font-size: 60px;
+  /* font-weight: ; */
+  
+}
+.mainInform p {
+  text-align: right;
+  font-family: 'SBAggroB';
+  font-size: 24px;
+  /* font-weight: 400; */
+}
+.mainInform strong {
+  font-size: 40px;
+}
+@keyframes movemoveRightTwice {
+  0%,25%, 50%,75%, 100% {
+      transform: translateX(0);
+    }
+    12.5%, 37.5% {
+      transform: translateX(20px);
+    }
+}
+.arrowCTA {
+  font-size: 52px;
+  position: absolute;
+  top : 50%;
+  right : 40px;
+  transform: translate(0, -50%);
+  animation: movemoveRightTwice 8s ease-in-out infinite;
+}
+.tools {
+  background-color: rgb(255, 255, 255);
+  flex: 1;
+  border-radius: 0 40px 40px 0;
+}
+
+
+
+/* Sign Up / Sing In-------------------------------------------*/
+.signUpCover {
+  background-color: rgb(248, 248, 248);
+  padding : 0px 40px 35px 40px;
+  border-radius: 30px;
+  border: 1px solid rgb(238, 238, 238);
+} 
+.signUpCoverIcon {
+  padding: 35px 0 40px 0;
+  display: flex;
+  justify-content: center;
+}
+.signUpCover h1 {
+  text-align: center;
+}
+
+.inputForm p {
+  margin-bottom: 0px;
+}
+
+.inputForm input {
+  padding-left: 20px;
+  border: none;
+  border-radius: 10px;
+  width: 300px;
+  height: 55px;
+  background-color: rgb(255, 255, 255);
+  margin-bottom: 20px;
+}
+.inputForm input:focus {
+  background-color: rgb(235, 235, 235);
+  outline: none;
+}
+.inputBtn {
+  width: 320px !important;
+  padding: 0px !important;
+  margin-top: 20px;
+  background-color: rgb(56, 56, 56) !important;
+  color: aliceblue;
+  font-size: 20px;
+  font-weight: 900;
+}
+
+.upIn {
+  display: flex;
+  justify-content: center;
+  font-size: 16px;
+  color: rgb(88, 88, 88);
+}
+.upIn a {
+  color: rgb(88, 88, 88);
+  text-decoration: none;
+}
+
+/* Chat-------------------------------------------*/
+
+.chatCover {
+  background-color: rgb(248, 248, 248);
+  padding : 0px 5px 20px 5px;
+  border-radius: 30px;
+  border: 1px solid rgb(238, 238, 238);
+  width: 450px;
+}
+.logoutBtn {
+  background: none;
+  border: none;
+}
+#chatBox {
+  width: 100%;
+  height: 689px;
+  overflow-y:scroll;
+}
+
+.aiChat{
+  display: flex;
+  justify-content: baseline;
+  align-items:flex-start;
+  gap:10px;
+  margin: 20px 0px 20px 20px;
+}
+.aiBalloon {
+  background-color: rgb(44, 44, 44);
+  border-radius: 10px;
+  color: white;
+  max-width: 270px;
+  padding:10px;
+  word-wrap: break-word;
+}
+
+.userChat{
+  display: flex;
+  justify-content: end;
+  margin: 20px 20px 20px 0px;
+}
+.userBalloon {
+  background-color: rgb(255, 255, 255);
+  border-radius: 10px;
+  color: rgb(0, 0, 0);
+  max-width: 270px;
+  padding:10px;
+
+
+}
+
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+::-webkit-scrollbar-track{
+  background: rgb(248, 248, 248);
+  width: 20px;
+}
+
+::-webkit-scrollbar-thumb{
+  background: rgb(78, 78, 78);
+  border-radius: 10px;
+}
+.chatForm {
+  display: flex;
+  justify-content: center;
+  position:relative;
+}
+.chatForm textarea{
+  resize: none;
+  outline: none;
+  border: 1px solid rgb(189, 189, 189);
+  border-radius: 10px;
+  width: 350px;
+  padding: 10px 40px 10px 10px;
+  font-size: 24px;
+  height: 24px;
+  overflow: hidden;
+
+}
+.chatForm button {
+  position:absolute;
+  top:8px;
+  right: 25px;
+  font-size: 25px;
+  background : none;
+  border: none;
+}
+
+/* Admin --------------------------------------------------- */
+.adminContainer {
+  width: 1400px;
+  height: 800px;
+  border-radius: 40px;
+  display: flex;
+  box-shadow: 0px 0px 10px rgb(194, 194, 194);
+}
+.verticalLine {
+  height: 100%;
+  width: 1px;
+  background-color: #e9e9e9;
+  /* box-shadow: 0px 0px 3px rgb(37, 37, 37); */
+}
+.horizontalLine {
+  height: 1px;
+  width: 100%;
+  background-color: #e9e9e9;
+  /* box-shadow: 0px 0px 3px rgb(37, 37, 37); */
+}
+/* 사이드 메뉴 */
+.sideMenu {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 40px 20px 40px 20px;
+}
+.sideMenu img {
+  width: 50px;
+}
+.sideMenu_bottom {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 55px;
+}
+.sideMenu_bottom svg {
+  font-size: 35px;
+}
+
+/* 유저 목록 */
+.userHead {
+  padding:20px 30px;
+}
+.userHeadTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-right: 30px;
+}
+.userHeadTop svg {
+  font-size: 25px;
+}
+.sortingFunc {
+  height: 40px;
+  width: 350px;
+  background-color: #e9e9e9;
+  border-radius: 10px;
+}
+.userList {
+  padding: 20px;
+}
+.userBox {
+  display: flex;
+  height: 110px;
+  /* background-color: antiquewhite; */
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 15px;
+  font-weight: 600;
+  border-radius: 20px;
+}
+.userBoxL {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.userIcon {
+  height: 50px;
+  width: 50px;
+  border-radius: 20px;
+  overflow: hidden;
+}
+.userIcon img{    
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.userEmail {
+  font-size: 20px;
+}
+.userState {
+  display: flex;
+  align-items: center;
+  gap:5px;
+}
+.userStateDate {
+  font-size: 16px;
+  color: #c7c7c7;
+}
+.userStateDot {
+  height: 8px;
+  width: 8px;
+  background-color: #c7c7c7;
+  border-radius: 10px;
+}
+.userBox svg {
+  font-size: 30px;
+}
+/* 채팅내용 + 상단의 chat CSS*/
+.chatDetail {
+  width: 500px;
+}
+.chatDetailHead svg {
+  font-size: 25px;
+}
+
+/* 유저 정보*/
+.userInfo {
+  padding:0 0 0 30px;
+  width: 360px;
+}
+.userInfos {
+  margin : 40px 0 0 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.userInfoHead {
+  display: flex;
+  align-items: center;
+  padding: 20px 30px;
+}
+.userInfoHead svg {
+  font-size: 30px;
+}
+.userInfos svg {
+  color: #9c9c9c;
+  font-size: 28px;
+}
+.userInfomn {
+  font-weight: 600;
+  color:#9c9c9c;
+}
+.userInfosmr {
+  overflow-y: scroll;
+  height: 200px;
+}
+.userInfoaw {
+  font-size: 18px;
+  font-weight: 600;
+}

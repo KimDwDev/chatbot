@@ -1,0 +1,16 @@
+# 백엔드 관련 
+mari_backend/main_backend/.env
+mari_backend/main_backend/.env.prod
+
+# 프론트엔드 관련 
+mari_frontend/main_frontend/.env
+mari_frontend/main_frontend/node_modules
+mari_frontend/main_frontend/build
+
+# 인공지능 관련 
+mari_bot/myenv
+mari_bot/main_backend/db.sqlite3
+mari_bot/main_backend/**/*/__pycache__
+mari_bot/main_backend/.env
+mari_bot/main_backend/**/*/migrations
+mari_bot/main_backend/.env.prod

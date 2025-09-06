@@ -1,0 +1,32 @@
+version: '3.9'
+
+services:
+  backend:
+    container_name: backend
+    build: ./main_backend
+    volumes:
+      - ./main_backend:/app/main_backend
+    # 나중에 바꾸어 주어야 함 
+    ports:
+      - 80:8080
+    env_file:
+      - ./main_backend/.env.prod
+    depends_on:
+      - postgres
+
+  postgres:
+    image: postgres:15
+    container_name: postgres
+    volumes:
+      - postgres_data:/var/lib/postgresql/data/
+    environment:
+      POSTGRES_USER: admin  
+      POSTGRES_PASSWORD: bnvssql0720
+      POSTGRES_DB: go_chats
+    # 여기도 테스트 용이랑 다름 
+    ports:
+      - 5432:5432
+    restart: always
+
+volumes:
+  postgres_data:

@@ -1,0 +1,138 @@
+/* Sign Up / Sing In-------------------------------------------*/
+.signUpCover {
+  background-color: rgb(248, 248, 248);
+  padding : 0px 50px 50px 50px;
+  border-radius: 30px;
+  border: 1px solid rgb(238, 238, 238);
+} 
+
+.signUpCover h1 {
+  text-align: center;
+}
+
+.inputForm p {
+  margin-bottom: 0px;
+}
+
+.inputForm input {
+  padding-left: 20px;
+  border: none;
+  border-radius: 10px;
+  width: 350px;
+  height: 65px;
+  background-color: rgb(255, 255, 255);
+  margin-bottom: 20px;
+}
+.inputForm input:focus {
+  background-color: rgb(235, 235, 235);
+  outline: none;
+}
+.inputBtn {
+  width: 370px !important;
+  padding: 0px !important;
+  margin-top: 20px;
+  background-color: rgb(56, 56, 56) !important;
+  color: aliceblue;
+  font-size: 20px;
+  font-weight: 900;
+}
+
+.upIn {
+  display: flex;
+  justify-content: center;
+  font-size: 16px;
+  color: rgb(88, 88, 88);
+}
+.upIn a {
+  color: rgb(88, 88, 88);
+  text-decoration: none;
+}
+
+/* Chat-------------------------------------------*/
+
+.chatCover {
+  background-color: rgb(248, 248, 248);
+  padding : 0px 5px 20px 5px;
+  border-radius: 30px;
+  border: 1px solid rgb(238, 238, 238);
+  width: 450px;
+}
+.logoutBtn {
+  background: none;
+  border: none;
+}
+#chatBox {
+  width: 100%;
+  height: 100% - 110px;
+  overflow-y:scroll;
+}
+
+.aiChat{
+  display: flex;
+  justify-content: baseline;
+  align-items:flex-start;
+  gap:10px;
+  margin: 20px 0px 20px 20px;
+}
+.aiBalloon {
+  background-color: rgb(44, 44, 44);
+  border-radius: 10px;
+  color: white;
+  max-width: 270px;
+  padding:10px;
+  word-wrap: break-word;
+}
+
+.userChat{
+  display: flex;
+  justify-content: end;
+  margin: 20px 20px 20px 0px;
+}
+.userBalloon {
+  background-color: rgb(255, 255, 255);
+  border-radius: 10px;
+  color: rgb(0, 0, 0);
+  max-width: 270px;
+  padding:10px;
+
+
+}
+
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+::-webkit-scrollbar-track{
+  background: rgb(248, 248, 248);
+  width: 20px;
+}
+
+::-webkit-scrollbar-thumb{
+  background: rgb(78, 78, 78);
+  border-radius: 10px;
+}
+.chatForm {
+  display: flex;
+  justify-content: center;
+  position:relative;
+}
+.chatForm textarea{
+  resize: none;
+  outline: none;
+  border: 1px solid rgb(189, 189, 189);
+  border-radius: 10px;
+  width: 350px;
+  padding: 10px 40px 10px 10px;
+  font-size: 24px;
+  height: 24px;
+  overflow: hidden;
+
+}
+.chatForm button {
+  position:absolute;
+  top:8px;
+  right: 25px;
+  font-size: 25px;
+  background : none;
+  border: none;
+}
