@@ -4,4 +4,5 @@
 ![alt text](image.png)
 
 ## 기술 로직 
-![alt text](image-1.png)
+<img width="1901" height="1066" alt="image" src="https://github.com/user-attachments/assets/d15e6d0a-2317-4d3e-a05c-315238696e13" />
+
